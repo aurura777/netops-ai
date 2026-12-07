@@ -1,0 +1,40 @@
+{
+  "SW-CORE-01": {
+    "downstream": [
+      "SW-ACC-01",
+      "SW-ACC-03"
+    ],
+    "upstream": []
+  },
+  "SW-CORE-02": {
+    "downstream": [
+      "SW-ACC-02",
+      "SW-ACC-04"
+    ],
+    "upstream": []
+  },
+  "SW-ACC-01": {
+    "downstream": [],
+    "upstream": [
+      "SW-CORE-01"
+    ]
+  },
+  "SW-ACC-02": {
+    "downstream": [],
+    "upstream": [
+      "SW-CORE-02"
+    ]
+  },
+  "SW-ACC-03": {
+    "downstream": [],
+    "upstream": [
+      "SW-CORE-01"
+    ]
+  },
+  "SW-ACC-04": {
+    "downstream": [],
+    "upstream": [
+      "SW-CORE-02"
+    ]
+  }
+}

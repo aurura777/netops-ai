@@ -1,0 +1,28 @@
+{"q": "端口 up 但 ping 不通怎么排查", "type": "事实", "expected_source": "network_handbook.md", "keyword": "VLAN"}
+{"q": "接口频繁 up down 是什么原因", "type": "事实", "expected_source": "network_handbook.md", "keyword": "光模块"}
+{"q": "CPU 占用高怎么查", "type": "事实", "expected_source": "network_handbook.md", "keyword": "CPU"}
+{"q": "设备登录不上去怎么办", "type": "事实", "expected_source": "network_handbook.md", "keyword": "VTY"}
+{"q": "VLANIF 为什么会一直 down", "type": "事实", "expected_source": "vlan_guide.md", "keyword": "成员口"}
+{"q": "Trunk 两端允许的 VLAN 不一致会怎样", "type": "事实", "expected_source": "vlan_guide.md", "keyword": "Trunk"}
+{"q": "灯亮着但是上不了网", "type": "口语", "expected_source": "network_handbook.md", "keyword": "指示灯"}
+{"q": "交换机特别卡，登录都变慢了，这是怎么回事啊", "type": "口语", "expected_source": "network_handbook.md", "keyword": "CPU"}
+{"q": "我们公司年假有几天", "type": "无答案", "expected_source": null}
+{"q": "华为 S12700 的采购价格是多少", "type": "无答案", "expected_source": null}
+{"q": "VLAN ID 应该怎么分段规划", "type": "事实", "expected_source": "vlan_guide.md", "keyword": "100-199"}
+{"q": "三层交换机怎么让两个 VLAN 互通", "type": "事实", "expected_source": "vlan_guide.md", "keyword": "Vlanif"}
+{"q": "子接口为什么要开 arp broadcast", "type": "事实", "expected_source": "vlan_guide.md", "keyword": "arp broadcast"}
+{"q": "光模块坏了有什么现象", "type": "事实", "expected_source": "network_handbook.md", "keyword": "光模块"}
+{"q": "两个部门的网络怎么打通", "type": "口语", "expected_source": "vlan_guide.md", "keyword": "Vlanif"}
+{"q": "端口老是断断续续的一会好一会坏的", "type": "口语", "expected_source": "network_handbook.md", "keyword": "up/down"}
+{"q": "怎么判断是不是网线的问题", "type": "口语", "expected_source": "network_handbook.md", "keyword": "CRC"}
+{"q": "管理地址突然连不上了", "type": "口语", "expected_source": "network_handbook.md", "keyword": "VTY"}
+{"q": "交换机最多支持多少人同时登录", "type": "无答案", "expected_source": null}
+{"q": "这台交换机的保修期是多久", "type": "无答案", "expected_source": null}
+{"q": "链路聚合有哪两种模式", "type": "事实", "expected_source": "h3c_l2_switch_config.pdf", "keyword": "LACP"}
+{"q": "QinQ 是怎么实现的", "type": "事实", "expected_source": "h3c_l2_switch_config.pdf", "keyword": "QinQ"}
+{"q": "怎么查看 MAC 地址表", "type": "事实", "expected_source": "h3c_l2_switch_config.pdf", "keyword": "MAC"}
+{"q": "端口隔离怎么配置", "type": "事实", "expected_source": "h3c_l2_switch_config.pdf", "keyword": "隔离"}
+{"q": "DHCP 中继怎么配置", "type": "事实", "expected_source": "h3c_l3_route_config.pdf", "keyword": "DHCP"}
+{"q": "IPv6 链路本地地址怎么生成", "type": "事实", "expected_source": "h3c_l3_route_config.pdf", "keyword": "链路本地地址"}
+{"q": "GRE 隧道起不来怎么排查", "type": "事实", "expected_source": "h3c_l3_route_config.pdf", "keyword": "GRE"}
+{"q": "静态路由怎么配置", "type": "事实", "expected_source": "h3c_l3_route_config.pdf", "keyword": "静态路由"}

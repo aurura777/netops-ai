@@ -1,0 +1,19 @@
+{
+  "_说明": "角色 → 可访问的文档列表。新人只能看公开手册，工程师能看二层配置，管理员才能看三层路由。",
+  "roles": {
+    "intern": [
+      "network_handbook.md"
+    ],
+    "engineer": [
+      "network_handbook.md",
+      "vlan_guide.md",
+      "h3c_l2_switch_config.pdf"
+    ],
+    "admin": [
+      "network_handbook.md",
+      "vlan_guide.md",
+      "h3c_l2_switch_config.pdf",
+      "h3c_l3_route_config.pdf"
+    ]
+  }
+}

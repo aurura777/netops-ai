@@ -1,0 +1,92 @@
+{
+  "SW-CORE-01": {
+    "model": "S12700",
+    "mgmt": "10.0.0.1",
+    "role": "核心",
+    "cpu": 42,
+    "mem": 55,
+    "uptime_days": 213,
+    "ports": {
+      "GE0/0/24": {
+        "status": "down",
+        "crc": 1520,
+        "last_change": "2026-12-04 09:12"
+      },
+      "GE0/0/12": {
+        "status": "up",
+        "rx_power_dbm": -23.1,
+        "crc": 12
+      }
+    }
+  },
+  "SW-CORE-02": {
+    "model": "S12700",
+    "mgmt": "10.0.0.2",
+    "role": "核心",
+    "cpu": 38,
+    "mem": 49,
+    "uptime_days": 213,
+    "ports": {
+      "GE0/0/1": {
+        "status": "up",
+        "crc": 0
+      },
+      "GE0/0/2": {
+        "status": "up",
+        "crc": 0
+      }
+    }
+  },
+  "SW-ACC-01": {
+    "model": "S5700",
+    "mgmt": "10.0.1.1",
+    "role": "接入",
+    "cpu": 21,
+    "mem": 33,
+    "uptime_days": 88,
+    "ports": {
+      "GE0/0/24": {
+        "status": "up",
+        "crc": 0
+      }
+    }
+  },
+  "SW-ACC-02": {
+    "model": "S5700",
+    "mgmt": "10.0.1.2",
+    "role": "接入",
+    "cpu": 67,
+    "mem": 44,
+    "uptime_days": 88,
+    "ports": {
+      "GE0/0/5": {
+        "status": "up",
+        "crc": 3021
+      }
+    }
+  },
+  "SW-ACC-03": {
+    "model": "S5700",
+    "mgmt": "10.0.1.3",
+    "role": "接入",
+    "cpu": 24,
+    "mem": 31,
+    "uptime_days": 88,
+    "ports": {
+      "GE0/0/8": {
+        "status": "flapping",
+        "crc": 8842,
+        "last_change": "2026-12-04 09:40"
+      }
+    }
+  },
+  "SW-ACC-04": {
+    "model": "S5700",
+    "mgmt": "10.0.1.4",
+    "role": "接入",
+    "cpu": 19,
+    "mem": 28,
+    "uptime_days": 88,
+    "ports": {}
+  }
+}

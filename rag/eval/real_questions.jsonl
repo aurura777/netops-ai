@@ -1,0 +1,20 @@
+{"id": 1, "question": "三楼会议室无线能连上但打不开网页，怎么排查"}
+{"id": 2, "question": "核心交换机下联口一直闪红灯，整个办公区都断了，先查什么"}
+{"id": 3, "question": "两台交换机之间的 Trunk 链路，新加的 VLAN 业务不通"}
+{"id": 4, "question": "VLANIF 配了地址，但终端 ping 不通网关"}
+{"id": 5, "question": "交换机 CPU 占用 90% 一直降不下来"}
+{"id": 6, "question": "SSH 登录设备提示认证失败"}
+{"id": 7, "question": "端口频繁 up/down，日志一直刷屏"}
+{"id": 8, "question": "链路聚合配置完成，但只有一个成员口是 Selected"}
+{"id": 9, "question": "同一交换机内 VLAN 互通正常，跨交换机就不通"}
+{"id": 10, "question": "怎么限制某个接入口只能学习 3 个 MAC 地址"}
+{"id": 11, "question": "怎么用 QinQ 把两个客户的 VLAN 隔离开"}
+{"id": 12, "question": "配了 DHCP 中继，客户端还是拿不到地址"}
+{"id": 13, "question": "IPv6 地址配好了但业务不通，链路本地地址是正常的"}
+{"id": 14, "question": "GRE 隧道状态一直是 down，怎么排查"}
+{"id": 15, "question": "静态路由写了，但流量还是走默认路由"}
+{"id": 16, "question": "交换机上怎么做端口镜像来抓包"}
+{"id": 17, "question": "光模块收光功率多少算正常范围"}
+{"id": 18, "question": "我们公司今年的交换机采购预算是多少"}
+{"id": 19, "question": "这台设备的保修期是几年"}
+{"id": 20, "question": "华为和 H3C 的 ACL 配置命令有什么区别"}

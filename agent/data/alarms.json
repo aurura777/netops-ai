@@ -1,0 +1,66 @@
+[
+  {
+    "id": "A001",
+    "time": "2026-12-04 09:12",
+    "device": "SW-CORE-01",
+    "type": "端口DOWN",
+    "severity": "高",
+    "detail": "GE0/0/24 状态变为 DOWN，该口下联办公区接入交换机"
+  },
+  {
+    "id": "A002",
+    "time": "2026-12-04 09:40",
+    "device": "SW-ACC-03",
+    "type": "端口频繁震荡",
+    "severity": "中",
+    "detail": "GE0/0/8 五分钟内 up/down 12 次，用户反馈刷视频卡顿"
+  },
+  {
+    "id": "A003",
+    "time": "2026-12-04 10:05",
+    "device": "SW-CORE-01",
+    "type": "CPU过高",
+    "severity": "中",
+    "detail": "CPU 持续 92%，业务暂未中断，风扇转速升高"
+  },
+  {
+    "id": "A004",
+    "time": "2026-12-04 10:30",
+    "device": "SW-ACC-01",
+    "type": "VLAN不通",
+    "severity": "高",
+    "detail": "新增 VLAN 210 业务无法跨交换机访问，同交换机内正常"
+  },
+  {
+    "id": "A005",
+    "time": "2026-12-04 11:02",
+    "device": "SW-CORE-02",
+    "type": "链路聚合异常",
+    "severity": "中",
+    "detail": "聚合组 1 中仅 GE0/0/1 为 Selected，GE0/0/2 为 Unselected"
+  },
+  {
+    "id": "A006",
+    "time": "2026-12-04 11:35",
+    "device": "SW-ACC-02",
+    "type": "MAC漂移",
+    "severity": "高",
+    "detail": "检测到 MAC 地址在不同端口间反复漂移，疑似二层环路"
+  },
+  {
+    "id": "A007",
+    "time": "2026-12-04 13:20",
+    "device": "SW-CORE-01",
+    "type": "光模块告警",
+    "severity": "中",
+    "detail": "GE0/0/12 收光功率 -23dBm，低于告警阈值"
+  },
+  {
+    "id": "A008",
+    "time": "2026-12-04 14:05",
+    "device": "SW-ACC-04",
+    "type": "登录失败",
+    "severity": "低",
+    "detail": "SSH 登录该设备连续认证失败 8 次，来源 10.20.30.44"
+  }
+]

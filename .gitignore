@@ -1,0 +1,11 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+logs/
+.DS_Store
+
+rag/index.json
+rag/index_meta.json
+agent/data/tickets.json
+agent/eval/traces.md

@@ -1,0 +1,13 @@
+services:
+  rag:
+    build: .
+    image: netops-rag:0.1
+    container_name: netops-rag
+    ports:
+      - "8000:8000"
+    # 密钥通过环境变量注入，不打进镜像
+    env_file:
+      - ../.env
+    volumes:
+      - ./logs:/app/logs
+    restart: unless-stopped
