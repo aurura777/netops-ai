@@ -9,3 +9,5 @@ rag/index.json
 rag/index_meta.json
 agent/data/tickets.json
 agent/eval/traces.md
+
+rag/rag.db

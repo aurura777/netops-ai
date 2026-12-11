@@ -61,7 +61,7 @@ Agent 的工具层直接复用知识库的检索能力，**两个模块共用一
 | Top3 命中率 | 87.5% |
 | 拒答准确率 | 100% |
 
-**人工可用性评估（20 条真实工单问题，人工标注能否直接使用）**
+**人工可用性评估（20 条自拟工单场景问题，人工标注能否直接使用）**
 
 | 链路 | 可用率 | 失败分布 |
 |---|---|---|
@@ -80,7 +80,7 @@ Agent 的工具层直接复用知识库的检索能力，**两个模块共用一
 cp .env.example .env
 # 填入 LLM_API_KEY（DeepSeek）与 EMBED_API_KEY（阿里云百炼）
 
-# 2. 建索引（约 2 分钟）
+# 2. 建索引（约 1 分钟，实测 47 秒）
 cd rag
 pip install -r requirements.txt
 python build_index.py --rebuild
@@ -95,7 +95,7 @@ docker compose up -d --build          # 容器化，带健康检查
 ## 目录结构
 
 ```
-fde-lab/
+netops-ai/
 ├── rag/                      知识库
 │   ├── ingest.py             解析 + 切片
 │   ├── build_index.py        向量化 + 增量索引
